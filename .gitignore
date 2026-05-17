@@ -1,0 +1,39 @@
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+esm_env/
+env/
+
+# ── Python cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ── Data files (too large for git) ────────────────────────────────────────────
+data/
+**/*.pdb
+**/*.npy
+**/*.npz
+**/*.h5
+**/*.gz
+
+# ── Model checkpoints & results ───────────────────────────────────────────────
+results/
+*.pt
+*.ckpt
+wandb/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── OS / IDE / AI ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
+.gemini/
+skills/
+.env
